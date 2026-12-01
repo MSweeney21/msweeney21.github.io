@@ -12,11 +12,21 @@
   <link rel="stylesheet" href="style.css?v=202611132030" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18529261772"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18529261772');</script>
+<style>
+/* Trade name beside the logo (this page only) */
+.brand span.brand-dba{max-width:17rem}
+.brand-dba b{display:block;font-weight:500;color:var(--ink)}
+.brand-dba em{display:block;font-style:normal}
+@media (max-width:960px){
+  .brand span.brand-dba{display:block;max-width:9.5rem;font-size:.78rem}
+  .brand-dba em{display:none}
+}
+</style>
 </head>
 <body>
 <header class="nav">
   <div class="container">
-    <a class="brand" href="index.html"><img src="logo.png" alt="Molokai Investments" /><span>Family business,<br />in that order.</span></a>
+    <a class="brand" href="index.html"><img src="logo.png" alt="Molokai Investments" /><span class="brand-dba"><b>Molokai Family &amp; Business Integration</b><em>Family business, in that order.</em></span></a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav class="menu" id="menu" aria-label="Main"><a href="family-cfo.html" aria-current="page">Family CFO</a><a href="strategy.html">Family Value Portfolio</a><a href="report.html">Free report</a><a href="about.html">About</a><a href="contact.html" class="btn btn--primary">Book a call</a></nav>
   </div>
