@@ -471,12 +471,14 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(15,35,71,.06),
 
 /* ---------- Molokai Musings signup ---------- */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.letter{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,22rem);gap:var(--s4);align-items:center}
-.letter .kicker{margin-bottom:var(--s1)}
-.letter h2{margin-bottom:var(--s1)}
-@media (max-width:860px){.letter{grid-template-columns:1fr}}
-.footer ul+h4{margin-top:var(--s3)}
-.foot-letter{display:grid;gap:.5rem;max-width:16rem}
-.foot-letter input[type=email]{width:100%;min-height:2.5rem;padding:.5rem .75rem;font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:var(--r)}
-.foot-letter input[type=email]:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(26,58,110,.12)}
-.foot-letter .btn{min-height:2.5rem;font-size:.9rem;color:var(--navy)}
+#letter{scroll-margin-top:5rem}
+.hero-letter{margin-top:var(--s3);font-size:.98rem}
+.field-join{display:flex;gap:.35rem;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:.3rem;transition:border-color .15s,box-shadow .15s}
+.field-join:focus-within{border-color:var(--navy);box-shadow:0 0 0 3px rgba(26,58,110,.12)}
+.field-join input,.form .field-join input{flex:1;min-width:0;width:auto;min-height:2.6rem;padding:0 .8rem;border:0;border-radius:0;background:transparent;font:inherit;font-size:1rem;color:var(--ink);outline:none;box-shadow:none}
+.field-join .btn{min-height:2.6rem;border-radius:8px}
+.foot-letter{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,27rem);gap:var(--s2) var(--s4);align-items:center;padding-bottom:var(--s5);margin-bottom:var(--s2);border-bottom:1px solid var(--line)}
+.foot-letter h3{font-size:1.75rem;margin-bottom:.15rem}
+.foot-letter p{font-size:1rem}
+@media (max-width:860px){.foot-letter{grid-template-columns:1fr}}
+@media (max-width:480px){.field-join{flex-direction:column}.field-join input,.form .field-join input{min-height:2.75rem}}
